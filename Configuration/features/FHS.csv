@@ -1,0 +1,16 @@
+name,kind
+male,categorical
+age,numerical
+currentSmoker,categorical
+cigsPerDay,numerical
+BPMeds,categorical
+prevalentStroke,categorical
+prevalentHyp,categorical
+diabetes,categorical
+totChol,numerical
+sysBP,numerical
+diaBP,numerical
+BMI,numerical
+heartRate,numerical
+glucose,numerical
+TenYearCHD,categorical

@@ -1,0 +1,10 @@
+model_params:
+  task_type: GPU
+  devices: '0'
+  gpu_ram_part: 0.5
+  thread_count: 4
+  allow_writing_files: false
+  loss_function: Logloss
+  iterations: 1000
+  learning_rate: 0.03
+  verbose: 0

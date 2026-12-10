@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the archived software release and the companion dataset when using this work."
+type: software
+title: "CAD_CTGAN_Code: Software for Optimising Coronary Artery Disease Prediction via CTGAN-Based Synthetic Data Volume Expansion"
+authors:
+  - family-names: Yu
+    given-names: Eunhyeok
+    affiliation: "Department of Applied Artificial Intelligence, Hanyang University, Republic of Korea"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/OREYH/CAD_CTGAN_Code"
+references:
+  - type: data
+    title: "CAD_CTGAN_Data: Research data for Optimising Coronary Artery Disease Prediction via CTGAN-Based Synthetic Data Volume Expansion"
+    authors:
+      - family-names: Yu
+        given-names: Eunhyeok
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25054214"

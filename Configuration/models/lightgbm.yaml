@@ -1,0 +1,13 @@
+model_params:
+  device_type: cuda
+  is_enable_sparse: false
+  gpu_device_id: 0
+  num_threads: 4
+  objective: binary
+  metric: binary_logloss
+  boosting_type: gbdt
+  max_depth: 31
+  num_leaves: 31
+  verbosity: 1
+train_params:
+  num_boost_round: 100

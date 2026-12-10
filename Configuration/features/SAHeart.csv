@@ -1,0 +1,11 @@
+name,kind
+sbp,numerical
+tobacco,numerical
+ldl,numerical
+adiposity,numerical
+famhist,categorical
+typea,numerical
+obesity,numerical
+alcohol,numerical
+age,numerical
+chd,categorical

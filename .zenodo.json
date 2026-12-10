@@ -1,0 +1,16 @@
+{
+  "title": "CAD_CTGAN_Code: Software for Optimising Coronary Artery Disease Prediction via CTGAN-Based Synthetic Data Volume Expansion",
+  "description": "Python software for reconstructing the original training and testing splits, refitting the prediction models with archived CTGAN samples and running the supplementary analyses on Cleveland, FHS and SAHeart. The refit uses the supplementary analysis implementation. The original main training workflow was only partially recoverable.",
+  "creators": [
+    {"name": "Yu, Eunhyeok", "affiliation": "Department of Applied Artificial Intelligence, Hanyang University, Republic of Korea"}
+  ],
+  "version": "1.0.0",
+  "license": "mit",
+  "upload_type": "software",
+  "language": "eng",
+  "access_right": "open",
+  "keywords": ["coronary artery disease", "CTGAN", "tabular data", "data augmentation", "machine learning"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25054214", "relation": "isSupplementedBy", "resource_type": "dataset"}
+  ]
+}

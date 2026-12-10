@@ -1,0 +1,15 @@
+name,kind
+age,numerical
+sex,categorical
+cp,categorical
+trestbps,numerical
+chol,numerical
+fbs,categorical
+restecg,categorical
+thalach,numerical
+exang,categorical
+oldpeak,numerical
+slope,categorical
+ca,categorical
+thal,categorical
+target,categorical

@@ -1,0 +1,19 @@
+model_params:
+  device_name: cuda
+  cat_emb_dim: 1
+  optimizer_fn: torch.optim.Adam
+  optimizer_params:
+    lr: 0.02
+  scheduler_fn: torch.optim.lr_scheduler.OneCycleLR
+  mask_type: entmax
+  verbose: 0
+  scheduler_params:
+    is_batch_level: true
+    max_lr: 0.05
+train_params:
+  max_epochs: 100
+  patience: 0
+  batch_size: 128
+  num_workers: 0
+  weights: 1
+  drop_last: true

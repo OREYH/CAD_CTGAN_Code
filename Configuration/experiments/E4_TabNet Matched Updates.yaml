@@ -1,0 +1,21 @@
+experiment_id: E4
+reference_experiment: E0
+
+# Data Split
+datasets: [Cleveland, FHS, SAHeart]
+protocol: fixed
+cv_folds: null
+split_seed: null
+
+# Augmentation Models
+augmentation_methods: [ctgan]
+synthetic_multiples: [1, 2, 3, 4, 5, 6]
+ctgan_seed: 0
+sampling_seed: 0
+smotenc: null
+
+# Prediction Models
+models: [tabnet]
+iterations: 3
+tabnet_modes: [matched_updates]
+selection: null

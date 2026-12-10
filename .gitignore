@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+.env
+Data/
+Results/
+CAD_CTGAN_Data/
+Kaggle/
+*.joblib
+*.pkl
+*.zip
+*.csv
+!Configuration/features/*.csv
+*.log
